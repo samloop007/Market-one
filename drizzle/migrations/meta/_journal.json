@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795994889048,
+      "tag": "0000_wholesale_store_schema_v1",
+      "breakpoints": true
+    }
+  ]
+}

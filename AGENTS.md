@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Wholesale commerce data uses Lovable Cloud with row-level access rules and database-side owner checks; keep inventory, retailer approvals, and order changes protected by server-enforced roles so browser state cannot grant store access.
