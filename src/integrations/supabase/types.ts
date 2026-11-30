@@ -90,6 +90,7 @@ export type Database = {
           freight_quote_status: string
           id: string
           payment_method: string
+          payment_option: string
           payment_status: string
           retailer_id: string
           shipping_method: string
@@ -108,6 +109,7 @@ export type Database = {
           freight_quote_status?: string
           id?: string
           payment_method: string
+          payment_option?: string
           payment_status: string
           retailer_id: string
           shipping_method: string
@@ -126,6 +128,7 @@ export type Database = {
           freight_quote_status?: string
           id?: string
           payment_method?: string
+          payment_option?: string
           payment_status?: string
           retailer_id?: string
           shipping_method?: string
@@ -212,37 +215,49 @@ export type Database = {
       }
       profiles: {
         Row: {
+          avatar_url: string | null
           business_name: string | null
           business_phone: string | null
           created_at: string
+          display_name: string | null
           email: string | null
           id: string
+          preferences: Json
           resale_tax_id: string | null
           status: string
           store_type: string | null
           updated_at: string
+          username: string | null
         }
         Insert: {
+          avatar_url?: string | null
           business_name?: string | null
           business_phone?: string | null
           created_at?: string
+          display_name?: string | null
           email?: string | null
           id: string
+          preferences?: Json
           resale_tax_id?: string | null
           status?: string
           store_type?: string | null
           updated_at?: string
+          username?: string | null
         }
         Update: {
+          avatar_url?: string | null
           business_name?: string | null
           business_phone?: string | null
           created_at?: string
+          display_name?: string | null
           email?: string | null
           id?: string
+          preferences?: Json
           resale_tax_id?: string | null
           status?: string
           store_type?: string | null
           updated_at?: string
+          username?: string | null
         }
         Relationships: []
       }
