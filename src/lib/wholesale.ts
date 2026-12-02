@@ -17,8 +17,8 @@ export type CartSummary = {
 
 export type CartQuantities = Record<string, number>;
 
-export const MINIMUM_ORDER_VALUE = 500;
-export const CART_STORAGE_KEY = "crateline-wholesale-cart-v1";
+export const MINIMUM_ORDER_VALUE = 25000;
+export const CART_STORAGE_KEY = "woleslare-pakistan-cart-v1";
 
 export function casePrice(product: WholesaleProduct, cases: number): number {
   if (cases >= 21) return product.price_21_plus;
